@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: student-task-manager
-          image: youssefen/student-task-manager:1.0
+          image: amrelsawy30/student-task-manager:v1
           imagePullPolicy: Always
           ports:
             - containerPort: 80
